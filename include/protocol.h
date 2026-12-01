@@ -8,6 +8,7 @@ static const uint8_t SMARTTRAP_KIND_METRIC = 0x01;
 static const uint8_t SMARTTRAP_KIND_OTA = 0x10;
 static const uint8_t SMARTTRAP_KIND_TIME = 0x11;
 static const uint8_t SMARTTRAP_KIND_MODE = 0x12;
+static const uint8_t SMARTTRAP_KIND_CALIBRATE = 0x13;
 static const uint8_t SMARTTRAP_MODE_COLLECT = 0;
 static const uint8_t SMARTTRAP_MODE_INFER = 1;
 static const uint8_t SMARTTRAP_CONF_NONE = 255;
